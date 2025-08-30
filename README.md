@@ -1,4 +1,4 @@
-hello-worId - 123
+hello-worId - BLOCKED 123
 ===========
 
-My first repository on GitHub.
+ Blocked first repository on GitHub.
